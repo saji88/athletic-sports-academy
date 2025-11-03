@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Event Invitation Posters</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family: 'poppins';
+}
+   body{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/bg2.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .poster-gallery {
+    display: flex;
+    /* grid-template-columns: repeat(auto-fill, minmax(376px, 1fr)); */
+    gap: 1.5rem;
+    padding: 2rem;
+    width: 100%;
+}
+    .poster-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+      text-align: center;
+    }
+    .poster-card:hover {
+      transform: scale(1.03);
+    }
+    .poster-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    .poster-info {
+      padding: 1rem;
+    }
+    a.btn.exit {
+    border: 2px solid #032e4c;
+    background-color: #032e4c;
+    padding: 8px 197px;
+    margin-top: 1px;
+     color: white;
+    margin-left: 6px;
+}
+.exit {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏆 Athletics Invitation 2025</h1>
+    <p>Join us to celebrate talent, teamwork, and triumph in the grand athletics meet!</p>
+  </header>
+
+  <div class="poster-gallery">
+
+    <!-- Poster 1 -->
+    <div class="poster-card">
+      <img src="images/invi1.jpg" alt="Annual Athletics Meet Poster" class="poster-img">
+      <div class="poster-info">
+        <h5>Annual Athletics Meet 2025</h5>
+        <p>Sports Ground, City Stadium<br>📅 October 25, 2025</p>
+        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#event1Modal">View Invitation</button>
+      </div>
+    </div>
+
+    <!-- Poster 2 -->
+    <div class="poster-card">
+      <img src="images/invi2.jpg" alt="Inter-School Championship Poster" class="poster-img">
+      <div class="poster-info">
+        <h5>Inter-School Championship</h5>
+        <p> National Sports Arena<br>📅 October 26, 2025</p>
+        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#event2Modal">View Invitation</button>
+      </div>
+    </div>
+
+    <!-- Poster 3 -->
+    <div class="poster-card">
+      <img src="images/invi3.jpg" alt="District-Level Sports Fiesta Poster" class="poster-img">
+      <div class="poster-info">
+        <h5>District-Level Sports Fiesta</h5>
+        <p> Central Ground, Main City<br>📅 October 27, 2025</p>
+        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#event3Modal">View Invitation</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Event 1 Modal -->
+  <div class="modal fade" id="event1Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-4">
+        <h4>Annual Athletics Meet 2025</h4>
+        <p><strong>Date:</strong> October 25, 2025</p>
+        <p><strong>Venue:</strong> Sports Ground, City Stadium</p>
+        <p>All athletes are invited to join the grand annual meet showcasing strength, speed, and spirit. Don’t miss this celebration of sportsmanship!</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event 2 Modal -->
+  <div class="modal fade" id="event2Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-4">
+        <h4>Inter-School Championship</h4>
+        <p><strong>Date:</strong> October 26, 2025</p>
+        <p><strong>Venue:</strong> National Sports Arena</p>
+        <p>Compete with top schools in an exciting series of track and field events. Witness emerging champions in action!</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event 3 Modal -->
+  <div class="modal fade" id="event3Modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-4">
+        <h4>District-Level Sports Fiesta</h4>
+        <p><strong>Date:</strong> October 27, 2025</p>
+        <p><strong>Venue:</strong> Central Ground, Main City</p>
+        <p>Be part of the district’s grand sports celebration. A perfect platform to display your athletic excellence and team spirit!</p>
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+  <div class="exit"><a href="index.php" class="btn exit">Exit</a></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
